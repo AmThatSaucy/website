@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kori's Ecommerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-left">
+                
+                <h1>THE SITE</h1>
+
+
+                <ul>
+                    <li> <a href="#shop">Shop</a></li>
+                    <li> <a href="#new-arrivals">New Arrivals</a></li>
+                    <li> <a href="#categories">Categories</a></li>
+                    <li> <a href="contact.html">Contact Us</a></li>
+
+                </ul>
+            </div>
+            <div class="right-nav">
+                <form action="search" class="search-bar">
+                    <span class="search-icon">
+                        <i class="fa fa-search"></i>
+
+                    </span>
+                    <input type="search" placeholder="Search for products..." aria-label="Search Products">
+
+                </form>
+                <div>
+                    <span class="user-icon">
+
+                        <i class="fa fa-user"></i>
+
+                    </span>
+                </div>
+                <div class="cart-icon">
+                    <span class="cart-symbol">
+                        <i class="fa fa-shopping-cart"></i>
+                    </span>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+
+
+    </header>
+    <section class="banner">
+        <div class="banner-content">
+            <h3>NEW COLLECTION</h3>
+            <span>
+                <h2>SUMMER SALE <br> Up to 50% Off</h2>
+                <p>Discover the latest trends in fashion and style. Limited time offer on selected items.</p>
+        </div>
+
+
+        <a href="product.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="featured-products">
+
+            <div class="product-header">
+                <h2>Featured Products</h2>
+                <span class="sort-options">
+                    <select name="sort" id="sort">
+                        <option value="sort">Sort by</option>
+                        <option value="price-low-high">Price: Low to High</option>
+                        <option value="price-high-low">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </span>
+            </div>
+            <div class="product-grid">
+                <!-- Product image from Pexels: https://pixabay.com/images/download/x-5777782_1920.png -->
+                <div class="product-card">
+                    <a href="product.html">
+                    <img src="img/white-t-shirt.png" alt="White T-shirt" height="300px">
+                    </a>
+                    <h3>Classic White T-shirt</h3>
+                    <p>$19.99</p>
+                </div>
+                <!---Product image from Freepick: https://www.freepik.com/free-photo/short-sleeve-black-t-shirt_30552336.htm#fromView=search&page=1&position=9&uuid=d429a757-41e8-4eb7-8511-c428b4de2fb4&query=black+t-+shirt-->
+                <div class="product-card">
+                    <img src="img/black-tshirt.png" alt="Black T-shirt" height="200px">
+                    <h3>Classic Black T-shirt</h3>
+                    <p>$19.99</p>
+                </div>
+                <!-- Product image from FreePick: https://www.freepik.com/free-psd/grey-knit-sweater-mens-fashion-winter-apparel-casual-wear-soft-texture-comfortable-clothing_409112571.htm#fromView=search&page=1&position=0&uuid=943d1138-c269-4c22-8100-a07feadbbb0c&query=clothes+png-->
+                <div class="product-card">
+                    <img src="img/red-t-shirt.png" alt="Red T-shirt" height="200px">
+                    <h3>Classic Red T-shirt</h3>
+                    <p>$19.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="img/marlon_delibasic-fashion-2799476.jpg" alt="Cool jacket" height="250px">
+                    <h3>Blue Jacket</h3>
+                    <p>$69.99</p>
+                </div>
+            </div>
+        </section>
+        <section class="arrival-products">
+            <h2>New Arrivals</h2>
+            <div class="product-grid">
+                <!--- product image from https://png.pngtree.com/png-clipart/20231005/original/pngtree-green-winter-sweater-png-image_13126217.png-->
+                <div class="product-card">
+                    <img src="img/pngtree-green-winter-sweater-png-image_13126217.png" alt="Green Sweater">
+                    <h3>Green Sweater</h3>
+                    <p>$29.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="img/yellow-dress.png" alt="Yellow Dress">
+                    <h3>Yellow Dress</h3>
+                    <p>$49.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="img/stux-running-shoe-371625_1280.jpg" alt="Blue Running Shoe" width="300px
+                    ">
+                    <h3>Blue Running Shoe</h3>
+                    <p>$79.99</p>
+                </div>
+                <div class="product-card">
+                    <img src="img/blue-sweater.png" alt="Blue Sweater">
+                    <h3>Blue Sweater</h3>
+                    <p>$39.99</p>
+                </div>
+
+            </div>
+            <button class="load-more">Load More Products</button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>THE SITE</h3>
+                <p>Your one-stop shop for all your needs</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                    <a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#"> New Arrivals</a></li>
+                    <li><a href="#"> Best Sellers</a></li>
+                    <li><a href="#"> Sale</a></li>
+                    <li><a href="#"> Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#"> Contact Us</a></li>
+                    <li><a href="#"> Shipping & Returns</a></li>
+                    <li><a href="#"> FAQ</a></li>
+                    <li><a href="#"> Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">&copy; 2026 THE SITE. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
